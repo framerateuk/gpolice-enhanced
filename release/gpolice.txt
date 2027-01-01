@@ -1,0 +1,90 @@
+G-Police Enhanced
+=================
+
+G-Police (Psygnosis, 1997) on Windows 10 / 11 and the Steam Deck, with a modern renderer, widescreen, a
+further view and twin-stick controls around the game's own code.
+
+No game files are included. You need your own G-Police CD for the PC.
+
+
+WHAT THIS PROJECT IS (AND WHAT IT ISN'T)
+
+It is about keeping an old game going: getting it to work on modern systems, in a way that suits modern
+screens and controllers and does what players expect today.
+
+It isn't a remaster: no new models, no hi-res textures, no attempt to make everything HD or 4K.
+
+
+WHAT'S NEW
+
+- GPU rendering at your display's resolution, with anti-aliasing
+- Widescreen up to ultrawide: more of the city at the sides, nothing stretched
+- A further view over the city; instruments at the screen's edges or in the middle
+- Steady shapes; filtered or sharp textures
+- 108 CRT filters
+- Xbox controllers from the first start: four layouts, or your own buttons; every key changeable
+- Installs the game from your CD image, with the CD's soundtrack
+- The original picture, if you want it
+
+
+SETTING UP
+
+1. Make a new folder and unzip this program into it.
+2. Put your CD in the same folder, as a CD image (.cue and .bin, or .ccd and .img).
+3. Run GPoliceEnhanced.exe.
+
+   GPoliceEnhanced.exe
+   GPolice.cue
+   GPolice.bin
+
+The image's name does not matter. The first start installs the game into a folder named game (some
+seconds). If it is interrupted, just run it again. The CD image is not needed after that. An .iso works
+too, but has no music.
+
+The program knows one version of the game: the US CD, the "AGP Enhanced" release (1.18).
+
+To update, replace GPoliceEnhanced.exe. Your settings and saved games stay.
+
+Steam Deck: add GPoliceEnhanced.exe to Steam as a non-Steam game and force Proton 11. No launch options.
+Controller: the Gamepad layout.
+
+
+CONTROLS (the Standard layout; more in the menu)
+
+  Action                     Controller                    Keyboard
+  -------------------------  ----------------------------  ------------------------
+  Nose down / up, turn       Left stick                    Arrow keys
+  Thrust forward / back      RT / LT                       Right Shift / Right Ctrl
+  Climb / descend            Right stick                   S / X
+  Fire                       A                             Left Ctrl
+  Airbrake                   B                             Left Alt
+  Scan                       RB                            C
+  Next / previous weapon     LB / X                        A / Z
+  Change view                Y                             Space
+  Look around (cockpit)      D-pad
+  Pause                      Menu (Start)                  Esc
+
+  The menu                   View (Back)                   F10
+  Original picture / Modern Renderer                       Ctrl+F6
+
+Controllers: XInput (Xbox controllers and pads that act as one). For a PlayStation controller use
+Steam Input or DS4Windows.
+
+
+SETTINGS
+
+They are in the folder game: enhanced.ini, enhancedkeys.ini, enhancedcrt.ini and GPOLICE.CFG; saved games are in GPOLICE.SAV.
+
+
+BUGS
+
+Please report them at https://github.com/framerateuk/gpolice-enhanced/issues with the steps that make it happen,
+screenshots if it is something you can see, and the file game\enhanced.log. Issues are for bugs; for something
+new, send a pull request.
+
+
+LEGAL
+
+This program contains no part of the original game. G-Police is (c) its rights holders; this project is not
+affiliated with or endorsed by them. The program is free software under the GNU General Public License
+v3.0 (LICENSE.txt); see NOTICE.txt for the parts it is built from.
