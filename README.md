@@ -179,6 +179,8 @@ happen here, so please include:
 
 It also helps to know whether the original picture (Ctrl+F6) has the same problem.
 
+**Issues made without effort will just be closed.** "It doesn't work" on its own gives me nothing to go on.
+
 **Issues are for bugs, not for feature requests** outside the scope of the original game or the spirit of this enhancement (see
 [What this project is](#what-this-project-is-and-what-it-isnt)). Requests for things like new models, new content or new game modes will be closed.
 
